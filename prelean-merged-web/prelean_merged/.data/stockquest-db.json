@@ -1,0 +1,59 @@
+{
+  "users": {
+    "usr_228af275-9fa7-4b50-aaf8-0a8b5c7217b0": {
+      "id": "usr_228af275-9fa7-4b50-aaf8-0a8b5c7217b0",
+      "name": "Aarav",
+      "email": "aarav.test@stockquest.edu",
+      "passwordHash": "4b3884c06dd1a60948618dc77ea2cab5:f4092691c5b3d9bc9c97d41db2cbc3fd2f0d610669388079e3fd286df478f766f9b12a925c756ab2b7dfe818a8cf90ccaad65e5f52b50d0384b57ab59a108b0e",
+      "progress": {
+        "xp": 95,
+        "streak": 1,
+        "lastActiveDate": "2026-11-21",
+        "completedLessons": {
+          "w1-l1": {
+            "lessonId": "w1-l1",
+            "title": "What is money?",
+            "xpEarned": 50,
+            "quizScore": 100,
+            "completedAt": "2026-11-21"
+          }
+        },
+        "unlockedWorlds": [
+          1
+        ],
+        "worldReviews": {},
+        "unlockedBadges": [
+          "daily-dedication",
+          "first-steps",
+          "paper-trader"
+        ],
+        "dailyChallengeAnsweredDate": "2026-11-21",
+        "portfolio": {
+          "cash": 84497.4,
+          "holdings": [
+            {
+              "symbol": "RELIANCE",
+              "name": "Reliance Industries Ltd",
+              "sector": "Energy & Retail",
+              "qty": 5,
+              "avgPrice": 3100.52
+            }
+          ],
+          "trades": [
+            {
+              "id": "tr-1795269283897-brh1",
+              "timestamp": "Day 1",
+              "symbol": "RELIANCE",
+              "side": "BUY",
+              "qty": 5,
+              "price": 3100.52,
+              "total": 15502.6
+            }
+          ],
+          "sessionDay": 2
+        }
+      },
+      "createdAt": "2026-11-21T13:55:17.485Z"
+    }
+  }
+}
